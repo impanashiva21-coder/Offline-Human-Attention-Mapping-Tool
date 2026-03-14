@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Offline Human Attention Mapping Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Attention Mapping</h1>
+<div class="session">
+<span id="attentionMode">Active</span>
+<span id="timer">00:00</span>
+</div>
+</header>
+
+<div class="cards">
+
+<div class="card">
+<h3>Focus Score</h3>
+<p id="focusScore">0%</p>
+</div>
+
+<div class="card">
+<h3>Productivity</h3>
+<p id="productivity">Good</p>
+</div>
+
+<div class="card">
+<h3>Session</h3>
+<p id="sessionTime">0</p>
+</div>
+
+<div class="card">
+<h3>Active Time</h3>
+<p id="activeTime">0</p>
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Mouse</h3>
+<p id="mouseCount">0</p>
+</div>
+
+<div class="card">
+<h3>Keyboard</h3>
+<p id="keyboardCount">0</p>
+</div>
+
+<div class="card">
+<h3>Idle Events</h3>
+<p id="idleCount">0</p>
+</div>
+
+<div class="card">
+<h3>Tab Switch</h3>
+<p id="windowSwitchCount">0</p>
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="heatmapBox">
+<h3>Heatmap Visualization</h3>
+<canvas id="heatmap" width="800" height="400"></canvas>
+</div>
+
+<div class="sidebar">
+
+<div class="panel">
+<h3>Focus Breakdown</h3>
+<p>Active: <span id="activeBreak">0</span></p>
+<p>Reading: <span id="readingBreak">0</span></p>
+<p>Distracted: <span id="distractedBreak">0</span></p>
+</div>
+
+<div class="panel">
+<h3>Controls</h3>
+<button onclick="showSummary()">Study Summary</button>
+<button onclick="exportData()">Export</button>
+<button onclick="clearData()">Clear</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
